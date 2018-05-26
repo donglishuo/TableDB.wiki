@@ -1,4 +1,4 @@
-新建分支, 每个阶段两个星期左右
+新建 dqlite 分支, 每个阶段两个星期左右
 * 验证 dqlite 接口的可行性
   * dqlite 通过 sqlite3_config 接口为 sqlite 添加了 replication 的接口
     * replicationBegin,
