@@ -10,7 +10,14 @@
   * dqlite 还有计划用 sqlite VFS 实现复制的分支
 * 适配 lua 接口
   * 这块主要基于 CanonicalLtd go-sqlite 实现的 (c)go 代码 和 lua c binding 本身的机制实现在 lua 层面的replication 接口
+    * ReplicationLeader
+    * ReplicationFollower
+    * ReplicationFrames
+    * ...
 * 将 npl raft port 过去
   * 适配 npl raft 到 lua 的 replication 的接口
+  * hashicorp raft implementation
+  * leader notification
+  * simplify FSM interface
 * 完善 npl raft 现有实现
   * snapshot/apply 等异步化
