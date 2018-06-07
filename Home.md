@@ -21,3 +21,12 @@
   * simplify FSM interface
 * 完善 npl raft 现有实现
   * snapshot/apply 等异步化
+
+----
+
+* tabledb client （nplc package）
+* 配置文件集中到单一文件 方便修改和维护
+* 解决server端必须和client端在同一子网的问题
+* 提高数据库的稳定性
+* 提供备份、迁移、恢复功能
+* 提供便捷有效的图形化数据操作的解决方案，如MySQL的workbanch等
